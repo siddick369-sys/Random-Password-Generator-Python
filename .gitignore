@@ -1,0 +1,28 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Python caches & coverage artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Build & release binaries
+build/
+dist/
+release/*.exe
+
+# Logs & OS temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
